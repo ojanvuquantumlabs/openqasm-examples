@@ -2,8 +2,8 @@
   "name": "LinearSystem-4x4-SPD",
   "description": "4x4 symmetric positive-definite linear system Ax = b (exact x = [1, 2, -1, 3])",
   "endpoint": "/v1/solve/linear",
-  "shots": 1000,
-  "matrix_a": [
+  "iterations": 30,
+  "A": [
     [
       4.0,
       1.0,
@@ -29,7 +29,7 @@
       3.0
     ]
   ],
-  "vector_b": [
+  "b": [
     6.0,
     6.0,
     1.0,
