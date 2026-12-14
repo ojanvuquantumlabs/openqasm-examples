@@ -1,0 +1,11 @@
+{
+  "name": "Sparse-BQM-2000-Ring",
+  "description": "2,000-variable sparse Max-Cut ring example for /v1/solve/qubo/hybrid (scales up to 1,000,000 variables)",
+  "endpoint": "/v1/solve/qubo/hybrid",
+  "n_vars": 2000,
+  "block_size": 512,
+  "sweeps": 2,
+  "annealing_steps": 60,
+  "shots_per_block": 20,
+  "note": "Generate linear=[-2.0]*2000 and edges=[[i, (i+1)%2000, 2.0] for i in range(2000)] in Python"
+}

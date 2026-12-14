@@ -1,0 +1,33 @@
+{
+  "name": "MaxCut-C4-Ring",
+  "description": "4-node ring Max-Cut formulated as min x^T Q x (optimal E = -4.0 on [0,1,0,1] or [1,0,1,0])",
+  "endpoint": "/v1/solve/qubo",
+  "shots": 1000,
+  "annealing_steps": 60,
+  "matrix": [
+    [
+      -2.0,
+      2.0,
+      0.0,
+      2.0
+    ],
+    [
+      0.0,
+      -2.0,
+      2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -2.0,
+      2.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -2.0
+    ]
+  ]
+}
